@@ -1,9 +1,13 @@
 import "./globals.css";
+import "@fortawesome/fontawesome-svg-core/styles.css";
 
+import { config as faConfig } from "@fortawesome/fontawesome-svg-core";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 
 import BottomNavbar from "@/components/BottomNavbar";
+
+faConfig.autoAddCss = false;
 
 const geistSans = Geist({
   variable: "--font-geist-sans",

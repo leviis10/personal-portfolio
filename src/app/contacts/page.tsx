@@ -1,8 +1,13 @@
+import { faSquareLinkedin } from "@fortawesome/free-brands-svg-icons";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 
 function Contacts() {
   return (
-    <div>Contacts</div>
-  )
+    <div>
+      <FontAwesomeIcon icon={faSquareLinkedin} />
+      Contacts
+    </div>
+  );
 }
 
-export default Contacts
+export default Contacts;
