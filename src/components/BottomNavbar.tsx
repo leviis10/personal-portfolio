@@ -17,7 +17,7 @@ const navItems = [
     title: "Projects",
   },
   {
-    href: "/contact",
+    href: "/contacts",
     title: "Contacts",
   },
 ];
