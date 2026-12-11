@@ -46,13 +46,13 @@ function BottomNavbar() {
   const activeMenuIndex = NAV_ITEMS.findIndex((navItem) => navItem.href === pathname);
 
   return (
-    <nav className="fixed bottom-8 left-1/2 -translate-x-1/2 rounded-full border p-1">
+    <nav className="fixed bottom-8 left-1/2 -translate-x-1/2 rounded-full border py-1.5 px-4.5">
       <div className="relative flex">
         <div
           style={{
             transform: `translateX(${activeMenuIndex * 100}%)`,
           }}
-          className="absolute h-12 w-12 rounded-full border border-gray-400 bg-gray-200 transition-all duration-300"
+          className="absolute h-12 w-12 rounded-full border border-gray-400 bg-gray-200 transition-all duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)]"
         ></div>
 
         {computeNavItems(pathname).map((navItem, i) => (
