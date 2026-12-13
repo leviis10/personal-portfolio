@@ -7,9 +7,9 @@ import ContactMeForm from "./components/ContactMeForm";
 function Contact() {
   return (
     <>
-      <h1 className="mb-3 text-center font-primary">Contact Me</h1>
+      <h1 className="heading-primary mb-3 text-center">Contact Me</h1>
       <ContactMeForm />
-      <div className="flex flex-col px-4">
+      <div className="container flex flex-col">
         <Link href="https://www.linkedin.com/in/levi-sutantio" target="_blank">
           <FontAwesomeIcon icon={faSquareLinkedin} /> Levi Indrajaya Sutantio
         </Link>

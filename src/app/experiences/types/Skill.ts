@@ -1,0 +1,27 @@
+type Skill =
+  | "java"
+  | "kubernetes"
+  | "oracle"
+  | "redis"
+  | "kafka"
+  | "jenkins"
+  | "git"
+  | "spring"
+  | "php"
+  | "laravel"
+  | "mysql"
+  | "github"
+  | "gitlab"
+  | "jira"
+  | "typescript"
+  | "nextjs"
+  | "framer"
+  | "postgres"
+  | "cloudflare"
+  | "digitalOcean"
+  | "godaddy"
+  | "express"
+  | "fastify"
+  | "prisma";
+
+export default Skill;

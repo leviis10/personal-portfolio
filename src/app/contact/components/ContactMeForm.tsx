@@ -30,7 +30,7 @@ function ContactMeForm() {
 
   // TODO: Handle form validation error
   return (
-    <form className="flex flex-col gap-4 px-4" onSubmit={handleSendEmail}>
+    <form className="container flex flex-col gap-4" onSubmit={handleSendEmail}>
       <Field>
         <FieldLabel htmlFor="email">Email</FieldLabel>
         <InputGroup>

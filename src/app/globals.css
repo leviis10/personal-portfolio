@@ -47,10 +47,12 @@
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
-@layer components {
-  .font-primary {
-    @apply text-4xl font-medium;
-  }
+@utility container {
+  @apply px-4;
+}
+
+@utility heading-primary {
+  @apply text-4xl font-medium;
 }
 
 :root {
