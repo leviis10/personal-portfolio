@@ -48,7 +48,7 @@ function BottomNavbar() {
   );
 
   return (
-    <div className="fixed bottom-0 left-0 h-24 w-full bg-black/5 backdrop-blur-xs">
+    <div className="fixed bottom-0 left-0 h-24 w-full backdrop-blur-xs rounded-full">
       <nav className="absolute bottom-4 left-1/2 -translate-x-1/2 rounded-full border px-4.5 py-1.5">
         <div className="relative flex">
           <div
