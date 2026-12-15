@@ -1,7 +1,6 @@
 "use client";
 
 import {
-  ConstructionIcon,
   HouseIcon,
   PhoneIcon,
   RouteIcon,
@@ -18,10 +17,6 @@ const NAV_ITEMS = [
   {
     href: "/experiences",
     Icon: RouteIcon,
-  },
-  {
-    href: "/projects",
-    Icon: ConstructionIcon,
   },
   {
     href: "/contact",
