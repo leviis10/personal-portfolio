@@ -2,7 +2,7 @@ import { faGithub, faSquareLinkedin } from "@fortawesome/free-brands-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import Link from "next/link";
 
-import ContactMeForm from "./components/ContactMeForm";
+import ContactMeForm from "./_components/ContactMeForm";
 
 function Contact() {
   return (

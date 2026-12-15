@@ -1,6 +1,6 @@
 import { Temporal } from "temporal-polyfill";
 
-import Experience from "../types/Experience";
+import Experience from "../_types/Experience";
 
 const experiencesData: Experience[] = [
   {

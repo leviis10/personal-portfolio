@@ -1,5 +1,5 @@
-import ExperienceList from "./components/ExperienceList";
-import getExperience from "./services/getExperience";
+import ExperienceList from "./_components/ExperienceList";
+import getExperience from "./_services/getExperience";
 
 async function Experiences() {
   const experiencesData = await getExperience();

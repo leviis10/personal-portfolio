@@ -9,7 +9,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 
-import Experience from "../types/Experience";
+import Experience from "../_types/Experience";
 import SkillIcon from "./SkillIcon";
 
 interface ExperienceItemProps {
