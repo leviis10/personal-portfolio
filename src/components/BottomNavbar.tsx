@@ -1,10 +1,6 @@
 "use client";
 
-import {
-  HouseIcon,
-  PhoneIcon,
-  RouteIcon,
-} from "lucide-react";
+import { HouseIcon, PhoneIcon, RouteIcon } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
@@ -43,7 +39,7 @@ function BottomNavbar() {
   );
 
   return (
-    <div className="fixed bottom-0 left-0 h-24 w-full backdrop-blur-xs rounded-full">
+    <div className="fixed bottom-0 left-0 h-24 w-full rounded-full backdrop-blur-xs">
       <nav className="absolute bottom-4 left-1/2 -translate-x-1/2 rounded-full border px-4.5 py-1.5">
         <div className="relative flex">
           <div
