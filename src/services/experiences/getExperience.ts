@@ -1,6 +1,6 @@
 import { Temporal } from "temporal-polyfill";
 
-import Experience from "../_types/Experience";
+import Experience from "@/types/experiences/Experience";
 
 const experiencesData: Experience[] = [
   {
@@ -80,6 +80,26 @@ const experiencesData: Experience[] = [
   },
 ];
 
-export default async function getExperience() {
-  return experiencesData;
+interface GetExperienceParams {
+  max?: number;
+}
+
+export default async function getExperience(params?: GetExperienceParams) {
+  const data = experiencesData;
+
+  if (params === undefined) {
+    return data;
+  }
+
+  const { max } = params;
+
+  if (max === undefined) {
+    return data;
+  }
+
+  if (data.length > max) {
+    return data.slice(0, max);
+  }
+
+  return data;
 }

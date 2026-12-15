@@ -8,8 +8,8 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
+import Experience from "@/types/experiences/Experience";
 
-import Experience from "../_types/Experience";
 import SkillIcon from "./SkillIcon";
 
 interface ExperienceItemProps {

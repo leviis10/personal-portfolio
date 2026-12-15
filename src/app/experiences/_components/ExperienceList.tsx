@@ -1,4 +1,5 @@
-import Experience from "../_types/Experience";
+import Experience from "@/types/experiences/Experience";
+
 import ExperienceItem from "./ExperienceItem";
 
 interface ExperienceListProps {

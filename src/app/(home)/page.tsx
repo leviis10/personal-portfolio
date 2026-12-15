@@ -1,7 +1,4 @@
-import { MoveRightIcon } from "lucide-react";
-import Link from "next/link";
-
-import { Card, CardAction, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import ExperienceSummary from "./_components/ExperienceSummary";
 
 export default function Home() {
   return (
@@ -19,18 +16,7 @@ export default function Home() {
           </a>
         </div>
 
-        <Card>
-          <CardHeader>
-            <CardTitle>Experiences</CardTitle>
-            <CardAction>
-              <Link href="/experiences" className="text-blue-500 underline">
-                See More Detail{" "}
-                <MoveRightIcon className="inline-block h-4 w-4" />
-              </Link>
-            </CardAction>
-          </CardHeader>
-          <CardContent></CardContent>
-        </Card>
+        <ExperienceSummary />
       </div>
     </>
   );
