@@ -1,3 +1,4 @@
+import { CalendarIcon, MapPinIcon } from "lucide-react";
 import Image from "next/image";
 
 import {
@@ -32,16 +33,21 @@ function ExperienceItem({ experience }: ExperienceItemProps) {
                 height={512}
                 src={experience.companyLogo.src}
                 alt={experience.companyLogo.alt}
-                className="inline-block w-full rounded-full"
+                className="block w-full rounded-xl"
               />
             </div>
-            <div>
-              <p className="text-muted-foreground mb-0.5">
-                {experience.workDate.start.toString()} -{" "}
-                {experience.workDate.end.toString()}
-              </p>
-
-              <p>{experience.location}</p>
+            <div className="flex flex-col gap-0.5">
+              <div className="text-muted-foreground flex items-center gap-1">
+                <CalendarIcon className="size-4" />
+                <p className="">
+                  {experience.workDate.start.toString()} -{" "}
+                  {experience.workDate.end.toString()}
+                </p>
+              </div>
+              <div className="flex items-center gap-1">
+                <MapPinIcon className="size-4" />
+                <p>{experience.location}</p>
+              </div>
             </div>
           </div>
 

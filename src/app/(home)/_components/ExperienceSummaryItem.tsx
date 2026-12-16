@@ -17,7 +17,7 @@ function ExperienceSummaryItem({ experience }: ExperienceSummaryItemProps) {
             height={512}
             src={experience.companyLogo.src}
             alt={experience.companyLogo.alt}
-            className="inline-block w-full rounded-full"
+            className="block w-full rounded-xl"
           />
         </div>
       </div>
