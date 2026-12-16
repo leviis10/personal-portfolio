@@ -1,7 +1,8 @@
 "use client";
 
-import { MailIcon, SendIcon, TagIcon } from "lucide-react";
-import React, { SubmitEventHandler, useState } from "react";
+import { MailIcon, SendIcon, TagIcon, UserRoundIcon } from "lucide-react";
+import { SubmitEventHandler, useState } from "react";
+import { toast } from "sonner";
 
 import { Button } from "@/components/ui/button";
 import { Field, FieldLabel } from "@/components/ui/field";
@@ -11,26 +12,51 @@ import {
   InputGroupInput,
 } from "@/components/ui/input-group";
 import { Textarea } from "@/components/ui/textarea";
+import { sendEmail } from "@/services/outbound/resendService";
 
 function ContactMeForm() {
+  const [usernameInput, setUsernameInput] = useState("");
   const [emailInput, setEmailInput] = useState("");
   const [subjectInput, setSubjectInput] = useState("");
   const [messageInput, setMessageInput] = useState("");
 
   // TODO: Make it to really send an email
-  const handleSendEmail: SubmitEventHandler<HTMLFormElement> = function (e) {
+  const handleSendEmail: SubmitEventHandler<HTMLFormElement> = async function (
+    e,
+  ) {
     e.preventDefault();
-    const request = {
+    const isSuccess = await sendEmail({
+      username: usernameInput,
       email: emailInput,
       subject: subjectInput,
       message: messageInput,
-    };
-    console.log(request);
+    });
+    if (!isSuccess) {
+      toast.error("Error occurred during send email");
+      return;
+    }
+
+    toast.success("Email sent successfully");
   };
 
   // TODO: Handle form validation error
   return (
     <form className="container flex flex-col gap-4" onSubmit={handleSendEmail}>
+      <Field>
+        <FieldLabel htmlFor="username">What we should call you?</FieldLabel>
+        <InputGroup>
+          <InputGroupInput
+            id="username"
+            placeholder="John Doe"
+            value={usernameInput}
+            onChange={(e) => setUsernameInput(e.target.value)}
+          />
+          <InputGroupAddon align="inline-start">
+            <UserRoundIcon />
+          </InputGroupAddon>
+        </InputGroup>
+      </Field>
+
       <Field>
         <FieldLabel htmlFor="email">Email</FieldLabel>
         <InputGroup>

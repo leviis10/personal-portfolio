@@ -6,6 +6,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 
 import BottomNavbar from "@/components/BottomNavbar";
+import { Toaster } from "@/components/ui/sonner";
 
 faConfig.autoAddCss = false;
 
@@ -31,6 +32,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body>
+        <Toaster position="top-center" richColors closeButton />
         <main className="pb-28">{children}</main>
         <BottomNavbar />
       </body>
