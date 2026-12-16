@@ -46,14 +46,14 @@ function BottomNavbar() {
             style={{
               transform: `translateX(${activeMenuIndex * 100}%)`,
             }}
-            className="absolute h-12 w-12 rounded-full border border-gray-400 bg-gray-200 transition-all duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)]"
+            className="absolute size-11 rounded-full border border-gray-400 bg-gray-200 transition-all duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)]"
           ></div>
 
           {computeNavItems(pathname).map((navItem, i) => (
             <Link
               key={i}
               href={navItem.href}
-              className="inline-block p-3 opacity-75"
+              className="inline-block p-2.5 opacity-75"
             >
               {navItem.title}
             </Link>
