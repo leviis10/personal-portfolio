@@ -41,7 +41,7 @@ function ExperienceItem({ experience }: ExperienceItemProps) {
                 <CalendarIcon className="size-4" />
                 <p className="">
                   {experience.workDate.start.toString()} -{" "}
-                  {experience.workDate.end.toString()}
+                  {experience.workDate.end?.toString() ?? "current"}
                 </p>
               </div>
               <div className="flex items-center gap-1">

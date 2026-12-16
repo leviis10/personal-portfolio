@@ -4,6 +4,22 @@ import Experience from "@/types/experiences/Experience";
 
 const experiencesData: Experience[] = [
   {
+    companyName: "Mandiri Utama Finance",
+    role: "Fullstack Developer",
+    companyLogo: {
+      // TODO: Use image src from object storage instead of local
+      src: "/assets/muf_logo.png",
+      alt: "MUF logo",
+    },
+    workDate: {
+      start: Temporal.PlainYearMonth.from("2026-12"),
+    },
+    location: "Jakarta Selatan, Indonesia",
+    jobDescription:
+      "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Iste molestiae blanditiis provident magnam, est amet aspernatur aut excepturi dolore, et voluptates dignissimos corrupti libero ipsam. Quibusdam magnam aperiam non animi.",
+    skills: [],
+  },
+  {
     companyName: "Bank Syariah Indonesia",
     role: "Backend Developer",
     companyLogo: {

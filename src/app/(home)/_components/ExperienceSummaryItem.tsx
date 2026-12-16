@@ -38,7 +38,7 @@ function ExperienceSummaryItem({ experience }: ExperienceSummaryItemProps) {
             <CalendarIcon className="size-3" />
             <p>
               {experience.workDate.start.toString()} &ndash;{" "}
-              {experience.workDate.end.toString()}
+              {experience.workDate.end?.toString() ?? "current"}
             </p>
           </div>
         </div>
