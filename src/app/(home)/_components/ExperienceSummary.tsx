@@ -1,4 +1,3 @@
-import { MoveRightIcon } from "lucide-react";
 import Link from "next/link";
 
 import {
@@ -15,11 +14,11 @@ async function ExperienceSummary() {
   return (
     <Card>
       <CardHeader>
-        <CardTitle>Experiences</CardTitle>
+        <CardTitle>Latest Experiences</CardTitle>
         <CardAction>
           {/* TODO: pick up the url from constants */}
           <Link href="/experiences" className="text-blue-500 underline">
-            See More Detail <MoveRightIcon className="inline-block h-4 w-4" />
+            See More...
           </Link>
         </CardAction>
       </CardHeader>
