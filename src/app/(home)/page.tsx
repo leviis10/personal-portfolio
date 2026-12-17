@@ -23,7 +23,7 @@ export default function Home() {
         </div>
 
         <Link
-          href="/assets/CV.pdf"
+          href="/assets/CV.pdf#toolbar=0"
           target="_blank"
           className={buttonVariants({ variant: "default", size: "default" })}
         >
