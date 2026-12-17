@@ -1,0 +1,9 @@
+*
+!public/
+!src/
+!bun.lock
+!components.json
+!eslint.config.mjs
+!next.config.ts
+!package.json
+!tsconfig.json
