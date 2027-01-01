@@ -1,6 +1,6 @@
-import CompanyLogo from "@/types/experiences/CompanyLogo";
-import Skill from "@/types/experiences/Skill";
-import WorkDate from "@/types/experiences/WorkDate";
+import CompanyLogo from "./CompanyLogo";
+import Skill from "./Skill";
+import WorkDate from "./WorkDate";
 
 export default interface Experience {
   companyName: string;

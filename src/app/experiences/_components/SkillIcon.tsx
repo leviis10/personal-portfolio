@@ -25,7 +25,7 @@ import {
   TypescriptIcon,
 } from "@dev.icons/react";
 
-import Skill from "../../../types/experiences/Skill";
+import Skill from "@/shared/types/experiences/Skill";
 
 interface SkillIconProps {
   skill: Skill;

@@ -1,4 +1,4 @@
-import Experience from "@/types/experiences/Experience";
+import Experience from "@/shared/types/experiences/Experience";
 
 import ExperienceItem from "./ExperienceItem";
 

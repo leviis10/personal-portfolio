@@ -1,7 +1,7 @@
 import { CalendarIcon, MapPinIcon } from "lucide-react";
 import Image from "next/image";
 
-import Experience from "@/types/experiences/Experience";
+import Experience from "@/shared/types/experiences/Experience";
 
 interface ExperienceSummaryItemProps {
   experience: Experience;

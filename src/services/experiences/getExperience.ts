@@ -6,7 +6,7 @@ import {
   MILKYANO_LOGO,
   MUF_LOGO,
 } from "@/shared/constants/assets";
-import Experience from "@/types/experiences/Experience";
+import Experience from "@/shared/types/experiences/Experience";
 
 const experiencesData: Experience[] = [
   {
