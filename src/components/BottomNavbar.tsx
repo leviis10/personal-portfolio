@@ -1,36 +1,33 @@
 "use client";
 
-import { HouseIcon, PhoneIcon, RouteIcon } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-// TODO: create constants file
+import {
+  CONTACT_ICON,
+  CONTACT_NAVIGATION_URL,
+  EXPERIENCES_ICON,
+  EXPERIENCES_NAVIGATION_URL,
+  HOME_ICON,
+  HOME_NAVIGATION_URL,
+} from "@/shared/constants/navigation";
+
+import BottomNavbarIconRenderer from "./BottomNavbarIconRenderer";
+
 const NAV_ITEMS = [
   {
-    href: "/",
-    Icon: HouseIcon,
+    href: HOME_NAVIGATION_URL,
+    icon: HOME_ICON,
   },
   {
-    href: "/experiences",
-    Icon: RouteIcon,
+    href: EXPERIENCES_NAVIGATION_URL,
+    icon: EXPERIENCES_ICON,
   },
   {
-    href: "/contact",
-    Icon: PhoneIcon,
+    href: CONTACT_NAVIGATION_URL,
+    icon: CONTACT_ICON,
   },
 ];
-
-const computeNavItems = function (pathname: string) {
-  return NAV_ITEMS.map((navItem) => ({
-    href: navItem.href,
-    title:
-      pathname === navItem.href ? (
-        <navItem.Icon size={24} fill="#000" />
-      ) : (
-        <navItem.Icon size={24} />
-      ),
-  }));
-};
 
 function BottomNavbar() {
   const pathname = usePathname();
@@ -49,13 +46,17 @@ function BottomNavbar() {
             className="absolute size-11 rounded-full border border-gray-400 bg-gray-200 transition-all duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)]"
           ></div>
 
-          {computeNavItems(pathname).map((navItem, i) => (
+          {NAV_ITEMS.map((navItem, i) => (
             <Link
               key={i}
               href={navItem.href}
               className="inline-block p-2.5 opacity-75"
             >
-              {navItem.title}
+              <BottomNavbarIconRenderer
+                pathname={pathname}
+                href={navItem.href}
+                iconName={navItem.icon}
+              />
             </Link>
           ))}
         </div>

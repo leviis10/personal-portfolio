@@ -7,6 +7,7 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
+import { EXPERIENCES_NAVIGATION_URL } from "@/shared/constants/navigation";
 
 import ExperiencesSummariesList from "./ExperiencesSummariesList";
 
@@ -16,8 +17,10 @@ async function ExperienceSummary() {
       <CardHeader>
         <CardTitle>Latest Experiences</CardTitle>
         <CardAction>
-          {/* TODO: pick up the url from constants */}
-          <Link href="/experiences" className="text-blue-500 underline">
+          <Link
+            href={EXPERIENCES_NAVIGATION_URL}
+            className="text-blue-500 underline"
+          >
             See More...
           </Link>
         </CardAction>

@@ -1,5 +1,11 @@
 import { Temporal } from "temporal-polyfill";
 
+import {
+  BYOND_LOGO,
+  CAPIO_LOGO,
+  MILKYANO_LOGO,
+  MUF_LOGO,
+} from "@/shared/constants/assets";
 import Experience from "@/types/experiences/Experience";
 
 const experiencesData: Experience[] = [
@@ -7,8 +13,7 @@ const experiencesData: Experience[] = [
     companyName: "Mandiri Utama Finance",
     role: "Fullstack Developer",
     companyLogo: {
-      // TODO: Use image src from object storage instead of local
-      src: "/assets/muf_logo.png",
+      src: MUF_LOGO,
       alt: "MUF logo",
     },
     workDate: {
@@ -23,8 +28,7 @@ const experiencesData: Experience[] = [
     companyName: "Bank Syariah Indonesia",
     role: "Backend Developer",
     companyLogo: {
-      // TODO: Use image src from object storage instead of local
-      src: "/assets/byond_logo.png",
+      src: BYOND_LOGO,
       alt: "BYOND logo",
     },
     workDate: {
@@ -51,8 +55,7 @@ const experiencesData: Experience[] = [
     companyName: "Capio Teknologi",
     role: "PHP Developer",
     companyLogo: {
-      // TODO: Use image src from object storage instead of local
-      src: "/assets/capio_logo.jpeg",
+      src: CAPIO_LOGO,
       alt: "Capio Teknologi logo",
     },
     workDate: {
@@ -68,8 +71,7 @@ const experiencesData: Experience[] = [
     companyName: "Milkyano Digital",
     role: "Software Engineer",
     companyLogo: {
-      // TODO: Use image src from object storage instead of local
-      src: "/assets/milkyano_logo.png",
+      src: MILKYANO_LOGO,
       alt: "Milkyano logo",
     },
     workDate: {
